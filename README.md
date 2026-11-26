@@ -162,3 +162,5 @@ admin steps are skipped.
 | `429 Daily model execution limit` | Plan limit; raise it in Admin → Content → Pricing (`Runs/day`) |
 | Browser tests fail on "empty"/counts | They expect a fresh database; recreate it and rerun |
 | Import errors running pytest | Run it from `backend/` (`pytest.ini` sets the path) |
+#   A x i o m  
+ 
