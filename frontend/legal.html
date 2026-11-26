@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About, Contact, Privacy &amp; Terms | Axiom</title>
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script type="module" src="assets/js/pages/legal.js"></script>
+</head>
+<body data-page="legal">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="main" class="section">
+    <div class="container prose">
+      <p class="alert alert-error" role="note" style="margin-bottom:2rem">
+        <strong>Draft documents.</strong> The text below describes how this software actually behaves. It is not legal advice and should be reviewed by a qualified professional before you operate it publicly.
+      </p>
+
+      <h1 style="font-size:2.4rem">Information</h1>
+
+      <h2 id="about">About</h2>
+      <p>Axiom is a mathematical modelling platform. You supply data, choose a statistical or machine-learning model, and the server fits it with scikit-learn and returns equations, metrics and chart data. An optional chat assistant can be connected to a language-model provider by the site operator; until then it says plainly that none is configured.</p>
+      <p>See the <a href="team.html">team page</a> for the people behind the project and the <a href="/docs">API documentation</a> for developers.</p>
+
+      <h2 id="contact">Contact</h2>
+      <p id="contact-email" class="muted">Loading…</p>
+
+      <h2 id="privacy">Privacy policy</h2>
+      <h3>What we store</h3>
+      <ul>
+        <li><strong>Account:</strong> your email, display name, role and a salted Argon2 password hash. Your password itself is never stored or logged.</li>
+        <li><strong>Chat:</strong> your conversations and messages, linked to your account.</li>
+        <li><strong>Model runs:</strong> the model type, parameters, column names, row counts, metrics and timing. <strong>The dataset you upload is processed in memory and is not saved.</strong></li>
+        <li><strong>Reviews:</strong> the rating, text and display name you submit.</li>
+        <li><strong>Security logs:</strong> sign-ins, failed attempts, administrative actions and errors, with IP address. Secrets are never written to logs.</li>
+        <li><strong>Cookies:</strong> one HTTP-only session cookie used only to keep you signed in. There are no advertising or analytics cookies.</li>
+      </ul>
+      <h3>Administrator access policy</h3>
+      <ul>
+        <li>Administrators can see account information, conversation metadata (owner, timestamps, message counts; conversation titles are hidden because they are taken from your first message) and system logs.</li>
+        <li>The content of your private messages is not shown in routine administration. It may be opened only to investigate abuse or a security incident, and every such access is recorded in the audit log.</li>
+        <li>Administrators can deactivate accounts and moderate reviews; these actions are logged.</li>
+      </ul>
+      <h3>Your choices</h3>
+      <p>You can delete any conversation from the chat sidebar. To have your account and data removed, use the contact address above.</p>
+
+      <h2 id="terms">Terms of service</h2>
+      <ul>
+        <li><strong>Acceptable use.</strong> Do not attempt to disrupt the service, probe other users' data, or upload data you have no right to process.</li>
+        <li><strong>Results.</strong> Model outputs are computed from the data you provide and are offered for analysis and education. They are not professional, medical, legal or financial advice, and are provided without warranty.</li>
+        <li><strong>Pricing.</strong> Displayed prices are placeholders until the operator configures real pricing. No payments are processed by this software.</li>
+        <li><strong>Limits.</strong> Usage limits apply per plan. Accounts may be suspended for abuse.</li>
+        <li><strong>Reviews.</strong> Items labelled “Demo content” are samples, not real customer endorsements.</li>
+      </ul>
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

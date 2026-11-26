@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
+  <title>Pricing | Axiom</title>
+  <link rel="stylesheet" href="assets/css/pricing.css">
+  <script type="module" src="assets/js/pages/pricing.js"></script>
+</head>
+<body data-page="pricing">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="main">
+    <section class="page-hero container">
+      <span class="eyebrow">Pricing</span>
+      <h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">Plans that grow with your analysis</h1>
+      <p class="lead">Start free. Upgrade when you need more runs and advanced models.</p>
+      <div class="billing-toggle" id="billing-toggle"></div>
+    </section>
+    <div class="container">
+      <div class="notice" id="notice"></div>
+      <div class="grid grid-3 plans" id="plans" aria-live="polite"></div>
+      <section class="compare" id="compare" hidden aria-labelledby="compare-title">
+        <h2 id="compare-title">Compare plans</h2>
+        <div class="table-wrap" id="compare-table" tabindex="0" role="region" aria-label="Plan comparison table"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

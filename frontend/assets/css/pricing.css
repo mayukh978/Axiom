@@ -1,0 +1,9 @@
+.billing-toggle { display: flex; justify-content: center; margin-block: var(--s-5); }
+.plans { align-items: stretch; }
+.plan .per { color: var(--muted); font-size: .85rem; min-height: 1.3em; margin: 0; }
+.plan .limit { font-size: .85rem; color: var(--electric-300); margin: 0; }
+.plan .btn { margin-top: var(--s-3); }
+.plan.is-current { border-color: rgba(34,211,238,.5); }
+.notice { max-width: 820px; margin: 0 auto var(--s-5); text-align: center; }
+.compare { margin-top: var(--s-7); }
+.compare h2 { text-align: center; margin-bottom: var(--s-5); font-size: 1.7rem; }

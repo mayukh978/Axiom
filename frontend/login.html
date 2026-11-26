@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <title>Log in | Axiom</title>
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <script type="module" src="assets/js/pages/login.js"></script>
+</head>
+<body data-page="login">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="main" class="auth-page">
+    <div class="card auth-card">
+      <div class="tabs" role="tablist" aria-label="Authentication mode">
+        <button type="button" role="tab" data-mode="login" aria-selected="true">Log in</button>
+        <button type="button" role="tab" data-mode="register" aria-selected="false">Sign up</button>
+      </div>
+      <h1 id="title">Welcome back</h1>
+      <p class="sub" id="subtitle">Log in to run models and chat.</p>
+      <div class="alert alert-error" id="form-alert" role="alert" hidden></div>
+      <form id="auth-form" novalidate style="margin-top:1rem">
+        <div class="field" id="name-field" hidden>
+          <label for="display_name">Display name</label>
+          <input class="input" id="display_name" name="display_name" type="text" autocomplete="name" maxlength="80">
+          <span class="field-error" id="display_name-error"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input class="input" id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          <span class="field-error" id="email-error"></span>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input class="input" id="password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+            <button class="icon-btn" id="toggle-password" type="button" aria-label="Show password" aria-pressed="false"></button>
+          </div>
+          <span class="hint" id="password-hint" hidden>At least 8 characters.</span>
+          <span class="field-error" id="password-error"></span>
+        </div>
+        <button class="btn btn-primary btn-block btn-lg" id="submit-btn" type="submit">Log in</button>
+      </form>
+      <p class="auth-foot">By continuing you agree to the <a href="legal.html#terms">Terms</a> and <a href="legal.html#privacy">Privacy Policy</a>.</p>
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

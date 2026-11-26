@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
+  <title>Reviews | Axiom</title>
+  <link rel="stylesheet" href="assets/css/reviews.css">
+  <script type="module" src="assets/js/pages/reviews.js"></script>
+</head>
+<body data-page="reviews">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="main">
+    <section class="page-hero container"><span class="eyebrow">Reviews</span>
+      <h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">What people say about Axiom</h1></section>
+    <div class="container reviews-layout">
+      <div>
+        <div id="summary"></div>
+        <p class="alert alert-error" id="demo-note" role="note" hidden style="border-color:rgba(251,191,36,.4);background:rgba(251,191,36,.08);color:#fde68a;margin-bottom:var(--s-4)"></p>
+        <div class="toolbar">
+          <h2 style="font-size:1.3rem;margin:0">All reviews</h2>
+          <div><label class="sr-only" for="sort">Sort reviews</label>
+            <select class="input" id="sort"><option value="newest">Newest first</option><option value="highest">Highest rated</option></select></div>
+        </div>
+        <div class="review-list" id="review-list" aria-live="polite"></div>
+        <p style="text-align:center;margin-top:var(--s-5)"><button class="btn btn-ghost" type="button" id="load-more" hidden>Load more reviews</button></p>
+      </div>
+      <aside id="review-form-box" aria-label="Write a review"></aside>
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

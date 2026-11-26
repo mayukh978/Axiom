@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin dashboard | Axiom</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+  <script type="module" src="assets/js/pages/admin.js"></script>
+</head>
+<body data-page="admin" data-requires-auth>
+  <a class="skip-link" href="#panel">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="main" class="container admin-page">
+    <div class="page-title"><div><span class="eyebrow">Administration</span><h1>Admin dashboard</h1></div></div>
+    <div class="admin-tabs" role="tablist" aria-label="Admin sections" id="tabs"></div>
+    <section id="panel" role="tabpanel" tabindex="-1" aria-live="polite"></section>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

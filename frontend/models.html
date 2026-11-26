@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathematical Models | Axiom</title>
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/models.css">
+  <script src="assets/vendor/katex/katex.min.js" defer></script>
+  <script src="assets/vendor/chartjs/chart.umd.js" defer></script>
+  <script type="module" src="assets/js/pages/models.js"></script>
+</head>
+<body data-page="models">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="main" class="container models-page">
+    <div class="page-title">
+      <div><span class="eyebrow">Modelling workspace</span><h1>Mathematical Models</h1>
+        <p class="lead">Choose a model, add data, and run it with scikit-learn. All calculations happen on the server; every number shown is computed from your data.</p></div>
+      <div id="quota" class="status-chip" hidden></div>
+    </div>
+
+    <div class="models-layout">
+      <nav class="model-nav" id="model-nav" aria-label="Models"><div class="skeleton" style="min-height:300px"></div></nav>
+
+      <div class="workspace">
+        <section class="card" id="model-info" aria-live="polite"></section>
+
+        <section class="card" id="dataset-card" aria-labelledby="ds-title">
+          <h2 id="ds-title"><span class="step-no">1</span> Dataset</h2>
+          <div id="dataset-gate" class="state" hidden><p>Log in to upload data and run models. You can still browse every model above.</p>
+            <a class="btn btn-primary btn-sm" href="login.html?next=models.html">Log in</a></div>
+          <div id="dataset-body">
+            <div class="seg" role="radiogroup" aria-label="Data source" id="source-tabs">
+              <button type="button" role="radio" aria-checked="true" data-panel="upload">Upload CSV</button>
+              <button type="button" role="radio" aria-checked="false" data-panel="paste">Paste CSV</button>
+              <button type="button" role="radio" aria-checked="false" data-panel="sample">Sample data</button>
+            </div>
+            <div class="panel" id="panel-upload">
+              <label class="file-drop" for="file-input"><span>Choose a CSV file</span><small>Header row required · up to 1 MB · max 5,000 rows × 50 columns</small>
+                <input id="file-input" type="file" accept=".csv,.txt,text/csv"></label>
+            </div>
+            <div class="panel" id="panel-paste" hidden>
+              <label class="sr-only" for="paste-input">CSV text</label>
+              <textarea class="input mono" id="paste-input" rows="6" placeholder="x,y&#10;1,2.1&#10;2,3.9&#10;3,6.2"></textarea>
+              <button class="btn btn-ghost btn-sm" type="button" id="paste-use" style="margin-top:.6rem">Use pasted data</button>
+            </div>
+            <div class="panel" id="panel-sample" hidden>
+              <p class="muted" id="sample-note"></p>
+              <button class="btn btn-ghost btn-sm" type="button" id="sample-use">Generate sample dataset</button>
+            </div>
+            <p class="field-error" id="dataset-error" role="alert"></p>
+            <div id="dataset-summary"></div>
+          </div>
+        </section>
+
+        <section class="card" id="config-card" aria-labelledby="cfg-title">
+          <h2 id="cfg-title"><span class="step-no">2</span> Columns &amp; parameters</h2>
+          <div id="config-body"><p class="muted">Add a dataset first.</p></div>
+        </section>
+
+        <div class="run-bar">
+          <button class="btn btn-primary btn-lg" id="run" type="button" disabled>Run model</button>
+          <span id="run-status" class="muted" role="status"></span>
+        </div>
+        <div class="alert alert-error" id="run-error" role="alert" hidden></div>
+
+        <section id="results" hidden aria-labelledby="results-title"><h2 id="results-title">Results</h2><div id="results-body"></div></section>
+      </div>
+    </div>
+
+    <section class="section" id="history" aria-labelledby="history-title">
+      <div class="page-title" style="margin-bottom:1rem"><h2 id="history-title" style="margin:0">Execution history</h2></div>
+      <div id="history-body"></div>
+      <div class="pager" id="history-pager" hidden></div>
+    </section>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

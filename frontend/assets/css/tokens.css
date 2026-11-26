@@ -1,0 +1,48 @@
+/* Design tokens: the single source of truth for the visual identity. */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("../vendor/fonts/inter-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../vendor/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 500; font-display: swap;
+  src: url("../vendor/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2"); }
+
+:root {
+  color-scheme: dark;
+  /* Palette */
+  --bg: #04060c;            /* near black */
+  --surface: #0a1224;       /* dark navy */
+  --surface-2: #0f1b33;
+  --surface-3: #16284d;
+  --primary: #1d4ed8;       /* deep blue */
+  --electric: #3b82f6;      /* electric blue */
+  --electric-300: #93c5fd;
+  --cyan: #22d3ee;          /* subtle accent */
+  --text: #f8fafc;
+  --text-2: #cbd5e1;
+  --muted: #8b9bb4;
+  --border: rgba(148, 163, 184, .16);
+  --border-strong: rgba(96, 165, 250, .38);
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --grad-brand: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 55%, #22d3ee 100%);
+  --grad-card: linear-gradient(180deg, rgba(18, 32, 61, .78), rgba(10, 18, 36, .78));
+
+  /* Type */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --fs-sm: .875rem; --fs-base: 1rem; --fs-lg: 1.125rem;
+  --fs-h1: clamp(2.4rem, 5.2vw + .5rem, 4.4rem);
+  --fs-h2: clamp(1.7rem, 2.4vw + .8rem, 2.6rem);
+  --fs-h3: 1.2rem;
+
+  /* Shape, spacing, motion */
+  --r-sm: 8px; --r-md: 12px; --r-lg: 18px; --r-xl: 26px; --r-pill: 999px;
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem; --s-5: 1.5rem; --s-6: 2rem; --s-7: 3rem; --s-8: 5rem;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
+  --shadow-md: 0 12px 30px -12px rgba(0, 0, 0, .7);
+  --shadow-glow: 0 0 0 1px var(--border-strong), 0 18px 50px -16px rgba(59, 130, 246, .55);
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --container: 1180px;
+  --header-h: 68px;
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Axiom: Mathematical modelling platform</title>
+  <meta name="description" content="Fit, evaluate and visualise mathematical and machine-learning models on your own data. Computed with scikit-learn.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
+  <script src="assets/vendor/katex/katex.min.js" defer></script>
+  <script type="module" src="assets/js/pages/landing.js"></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <span class="pill"><b>NEW</b> Eight scikit-learn models, one workspace</span>
+        <h1 id="hero-title">Model the world with <span class="gradient-text">mathematical precision.</span></h1>
+        <p class="lead">Upload your data, choose a model, and get real equations, metrics and interactive charts, all computed on the server with scikit-learn. A built-in chat assistant is ready for the LLM provider you choose to connect.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="login.html?mode=register" data-auth-cta><span>Get Started</span><span data-icon="arrow"></span></a>
+          <a class="btn btn-ghost btn-lg" href="models.html">Explore Models</a>
+        </div>
+        <div class="stack-row" aria-label="Technology">
+          <span>Powered by</span><span class="mono">FastAPI</span><span class="mono">scikit-learn</span><span class="mono">NumPy</span><span class="mono">pandas</span><span class="mono">SQLite</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Capabilities</span><h2 id="features-title">Everything you need to go from data to insight</h2>
+          <p class="lead">Rigorous methods, transparent assumptions, and results you can verify.</p></div>
+        <div class="grid grid-3">
+          <article class="card hoverable reveal"><div class="icon-box"><span data-icon="sigma"></span></div><h3>Mathematical modelling</h3><p>Fit linear, polynomial, tree-based and kernel models, then read the resulting equations, coefficients and parameters.</p></article>
+          <article class="card hoverable reveal"><div class="icon-box"><span data-icon="chart"></span></div><h3>Statistical analysis</h3><p>R², MAE, RMSE, accuracy, ROC AUC and silhouette scores, computed from your data and never estimated.</p></article>
+          <article class="card hoverable reveal"><div class="icon-box"><span data-icon="trend"></span></div><h3>Predictive modelling</h3><p>Hold-out evaluation with reproducible random seeds, plus predictions for new rows you supply.</p></article>
+          <article class="card hoverable reveal"><div class="icon-box"><span data-icon="cpu"></span></div><h3>Machine learning</h3><p>Logistic regression, random forests, support vector regression and K-Means, powered by scikit-learn.</p></article>
+          <article class="card hoverable reveal"><div class="icon-box"><span data-icon="terminal"></span></div><h3>Computational analysis</h3><p>The heavy lifting runs in Python on the server with NumPy and pandas; the browser only presents results.</p></article>
+          <article class="card hoverable reveal"><div class="icon-box"><span data-icon="activity"></span></div><h3>Interactive visualisations</h3><p>Regression curves, scatter plots, cluster maps, scree plots and confusion matrices rendered as live charts.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">How it works</span><h2 id="how-title">Four steps from CSV to conclusions</h2></div>
+        <ol class="steps" style="list-style:none;padding:0;margin:0">
+          <li class="step reveal"><h3>Bring your data</h3><p>Upload a CSV or paste values. Columns are validated before anything runs.</p></li>
+          <li class="step reveal"><h3>Choose a model</h3><p>Pick from eight models and tune parameters within documented, safe ranges.</p></li>
+          <li class="step reveal"><h3>Compute on the server</h3><p>Train/test splitting, preprocessing and fitting happen in scikit-learn with a fixed random seed.</p></li>
+          <li class="step reveal"><h3>Inspect the results</h3><p>Review metrics, equations and charts, and keep a history of every execution.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="models" aria-labelledby="models-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Mathematical models</span><h2 id="models-title">Featured mathematical models</h2>
+          <p class="lead">Each model documents its assumptions and mathematical foundation.</p></div>
+        <div class="grid grid-4" id="models-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Testimonials</span><h2 id="reviews-title">What people are saying</h2></div>
+        <div class="grid grid-3" id="reviews-preview"></div>
+        <p style="margin-top:1.5rem"><a class="btn btn-ghost" href="reviews.html">Read all reviews</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Pricing</span><h2 id="pricing-title">Simple plans that scale with you</h2></div>
+        <div class="grid grid-3" id="pricing-preview"></div>
+        <p style="margin-top:1.5rem"><a class="btn btn-primary" href="pricing.html">Compare plans</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Ready to put your data to work?</h2>
+          <p class="lead">Create an account and run your first model in minutes.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="login.html?mode=register" data-auth-cta><span>Get Started</span><span data-icon="arrow"></span></a>
+            <a class="btn btn-ghost btn-lg" href="chat.html">OpenChat</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <noscript><p style="padding:1rem;text-align:center">This site needs JavaScript to load data from the server.</p></noscript>
+</body>
+</html>
